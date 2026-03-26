@@ -42,11 +42,18 @@ class SistemaDespesas(ctk.CTk):
             font=("Arial", 16, "bold")
         )
         subtitulo.pack(pady=(10, 15))
+        
+        paragrafo = ctk.CTkLabel(
+            self.container,
+            text="Digite a seguir a quantidade de salas comerciais que sua empresa tem:",
+            font=("Arial", 12)
+        )
+        paragrafo.pack(pady=(10, 15))
 
         self.entry_qtd = ctk.CTkEntry(
             self.container,
-            placeholder_text="Digite a quantidade de salas",
-            width=175
+            placeholder_text="Digite aqui",
+            width=150
         )
         self.entry_qtd.pack(pady=10)
 
